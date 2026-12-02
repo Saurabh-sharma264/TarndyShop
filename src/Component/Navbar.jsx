@@ -40,15 +40,15 @@ export default function Navbar() {
             <li><a href="doctors.html">Doctors</a></li>
             <li className="dropdown"><a href="#"><span>More Pages</span> <i className="bi bi-chevron-down toggle-dropdown"></i></a>
             <ul>
-              <li><a href="department-details.html">Department Details</a></li>
-              <li><a href="service-details.html">Service Details</a></li>
-              <li><a href="appointment.html">Appointment</a></li>
-              <li><a href="testimonials.html">Testimonials</a></li>
-              <li><a href="faq.html">Frequently Asked Questions</a></li>
-              <li><a href="gallery.html">Gallery</a></li>
-              <li><a href="terms.html">Terms</a></li>
-              <li><a href="privacy.html">Privacy</a></li>
-              <li><a href="404.html">404</a></li>
+              <li><a href="">Department Details</a></li>
+              <li><a href="">Service Details</a></li>
+              <li><a href="">Appointment</a></li>
+              <li><a href="html">Testimonials</a></li>
+              <li><a href="">Frequently Asked Questions</a></li>
+              <li><a href="">Gallery</a></li>
+              <li><a href="">Terms</a></li>
+              <li><a href="">Privacy</a></li>
+              <li><a href="">404</a></li>
             </ul>
             </li>
             <li className="dropdown"><a href="#"><span>Dropdown</span> <i className="bi bi-chevron-down toggle-dropdown"></i></a>
